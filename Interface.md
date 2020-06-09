@@ -8,7 +8,7 @@ In the official build as well as your own custom builds, the order of the classe
 # Single Tween Object
 As the heading suggests, the following two methods allow you to create tween objects for individual HTML elements.
 
-`.to()` interface function is the most simple method which allows you to create tween objects for animating CSS properties from a specific default value OR from current/computed value TO a desired value. It's performance is not the same as for the other method as it has to compute the default/current value on tween .start() and thus delays the animation for a couple of milliseconds; still this feature is great for simple animations AND it has the ability to stack transform properties as they go, making smooth transform animations on chained tweens.
+**.to()** interface function is the most simple method which allows you to create tween objects for animating CSS properties from a specific default value OR from current/computed value TO a desired value. It's performance is not the same as for the other method as it has to compute the default/current value on tween .start() and thus delays the animation for a couple of milliseconds; still this feature is great for simple animations AND it has the ability to stack transform properties as they go, making smooth transform animations on chained tweens.
 
 Considering a given div element is already transparent, a super quick example would be:
 
@@ -18,16 +18,16 @@ KUTE.to('#selector',{opacity:1}).start()
 
 As you might have guessed, this method is useful for creating simple animations such as for scroll, hide/reveal elements, or generally when you don't know the current value of the property you are trying to animate.
 
-`.fromTo()` method is the best way to build animations for BEST performance and absolute control. The tests prove this method to be the fastest method but unlike the .to() method, it does not stack transform properties on chained tweens. Along with the performance advantage, you can set measurement units for both starting and end values, to avoid glitches. We've talked about this in the features page. Here's a quick example:
+**.fromTo()** method is the best way to build animations for BEST performance and absolute control. The tests prove this method to be the fastest method but unlike the .to() method, it does not stack transform properties on chained tweens. Along with the performance advantage, you can set measurement units for both starting and end values, to avoid glitches. We've talked about this in the features page. Here's a quick example:
 
 ```javascript
 KUTE.fromTo('#selector',{opacity:1},{opacity:0}).start()
 ```
 
 # Tween Object Collections
-The two interface functions allow you to create animations for multiple HTML elements at the same time, all in a single line of code. They use the above methods to create a tween object for each element of the collection and also enable the tween control methods in this new context.
+The two interface functions allow you to create animations for multiple HTML elements at the same time, all in a single line of code. They use the [Tween Collection](https://github.com/thednp/kute.js/wiki/Tween#Tween-Collection) class to create a tween object for each element of the collection and also enable the tween control methods in this new context.
 
-`.allTo()` method allows you to create an array of tween objects for a collection of elements. This method is using the above .to() method and inherits it's functionality. Considering a given collection myDivs elements, a nice example would be:
+**.allTo()** method allows you to create an array of tween objects for a collection of elements. This method is using the above .to() method and inherits it's functionality. Considering a given collection myDivs elements, a nice example would be:
 
 ```javascript
 // on the fly, grab the elements by className,
@@ -39,7 +39,7 @@ var myDivs          = document.querySelectorAll('.my-div-class');
 var myDivsTweens    = KUTE.allTo( myDivs, {opacity:1}, {offset: 200, duration: 500} );
 ```
 
-`.allFromTo()` interface function is also a method to animate a collection of elements and it uses the `.fromTo()` method. Quick example:
+**.allFromTo()** interface function is also a method to animate a collection of elements and it uses the `.fromTo()` method. Quick example:
 
 ```javascript
 KUTE.allFromTo( myDivs, {opacity:1}, {opacity:0}, {offset: 200, duration: 500} ).start()
