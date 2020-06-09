@@ -6,7 +6,7 @@ $ npm install --save kute.js
 ```
 
 ## Require and CommonJS
-```
+```javascript
 var KUTE = require("kute.js");
 
 // start tweening
@@ -21,17 +21,27 @@ let myTween = KUTE.to(translateX:150).start();
 ```
 
 ## Working Locally
+Download latest master from github, copy files from `dist` folder to your `app/assets/js/` folder, thenadd the following code, the best would be to put it at the end of your body tag:
+
+```markup
+<script src=".app/assets/js/kute.min.js"></script> <!-- KUTE.js -->
+<script>
+  // Your awesome animation coding here.
+</script>
+```
+
+## CDN
 In your website or your localhost, add the following code, the best would be to put it at the end of your body tag:
 
 ```markup
-<script src="https://cdn.jsdelivr.net/npm/kute.js@3.0.0/kute.min.js"></script> <!-- KUTE.js -->
+<script src="https://cdn.jsdelivr.net/npm/kute.js@2.0.0/kute.min.js"></script> <!-- KUTE.js -->
 <script>
   // Your awesome animation coding here.
 </script>
 ```
 An alternate CDN link here:
 ```markup
-<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/3.0.0/kute.min.js"></script> <!-- KUTE.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/2.0.0/kute.min.js"></script> <!-- KUTE.js -->
 <script>
   // Your awesome animation coding here.
 </script>
@@ -39,7 +49,7 @@ An alternate CDN link here:
 
 
 ## Legacy Browsers
-While KUTE.js v3.x don't actively support legacy browsers, there are some workarounds you can play with: create a custom build to handle the properties you want to support on legacy browsers, set ways to detect the browsers and give them spacial tween objects.
+While KUTE.js v2.x doesn't actively support proprietary legacy browsers CSS properties, there are some workarounds you can play with: create a custom build to handle the properties you want to support on legacy browsers, set ways to detect the browsers and give them spacial tween objects.
 
 Some browsers don't actually support many properties, for instance IE8 doesn't support any transform property or RGBA colors while IE9 can only do 2D transformations. Check the [2D transforms](http://caniuse.com/#feat=transforms2d) and the [3D transforms](http://caniuse.com/#feat=transforms3d) browser support list for more information.
 
