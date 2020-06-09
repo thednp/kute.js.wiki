@@ -1,5 +1,5 @@
 # Overview
-KUTE.js comes with three Tween constructor versions that are responsible for creating your tween objects. These objects are the bread and butter of the JavaScript animation.
+KUTE.js comes with three Tween constructor versions that are responsible for creating your tween objects, the bread and butter of the JavaScript animation. In addition it comes with a useful tool to create multiple tween objects in a staggering effect.
 
 # Tween Base
 The **Tween Base** class is the most basic constructor and covers the mininum required options and methods for animation and is the fastest in terms of performance.
