@@ -1,5 +1,5 @@
 ## NPM
-You can install KUTE.js package by using either NPM.
+You can install KUTE.js package via NPM.
 
 ```
 $ npm install --save kute.js
