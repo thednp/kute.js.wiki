@@ -20,16 +20,6 @@ import KUTE from 'kute.js'
 let myTween = KUTE.to(translateX:150).start();
 ```
 
-## Working Locally
-Download latest master from github, copy files from `dist` folder to your `app/assets/js/` folder, then add the following code, the best would be to put it at the end of your body tag:
-
-```markup
-<script src=".app/assets/js/kute.min.js"></script> <!-- KUTE.js -->
-<script>
-  // Your awesome animation coding here.
-</script>
-```
-
 ## CDN
 In your website or your localhost, add the following code, the best would be to put it at the end of your body tag:
 
@@ -46,6 +36,112 @@ An alternate CDN link here:
   // Your awesome animation coding here.
 </script>
 ```
+
+## Working Locally
+Download latest master from github, copy files from `dist` folder to your `app/assets/js/` folder, then add the following code, the best would be to put it at the end of your body tag:
+
+```markup
+<script src=".app/assets/js/kute.min.js"></script> <!-- KUTE.js -->
+<script>
+  // Your awesome animation coding here.
+</script>
+```
+
+# Custom Builds
+I'm sure many of you would like to create custom builds and KUTE.js comes packed with rollup build scripts you can work with to deliver your ideas instantly. Create a new file `kute.js/src/index-custom.js`, paste the following
+code (this is from the `index.js` with added comments):
+
+```javascript
+import {version as Version} from './../package.json'
+import Objects, {Util} from './core/objects.js'
+import Process from './core/process.js'
+import Internals,{Render} from './core/internals.js'
+import Interpolate from './core/interpolate.js'
+import CubicBezier from 'cubic-bezier-easing'
+import Easing from './easing/easing-bezier.js'
+import Selector from './util/selector.js'
+
+// TweenConstructor
+import Tween from './tween/tween.js'
+import TweenCollection from './tween/tweenCollection.js' // comment out if you don't want to use the allTo() and allFromTo() methods
+import {to,fromTo} from './core/interface.js'
+import {allTo,allFromTo} from './core/interface.js' // comment out if you don't need tweenCollection feature
+
+// import {default as Animation} from './animation/animationDevelopment.js' // use whatever Animation class you want
+import Animation from './animation/animation.js'
+
+// import components' objects
+// add/remove/replace any component 
+import {essentialBoxModelOps} from './components/boxModel.js'
+import {colorsOps} from './components/colorProperties.js'
+import {attrOps} from './components/htmlAttributes.js'
+import {opacityOps} from './components/opacityProperty.js'
+import {textWriteOps} from './components/textWrite.js'
+import {transformOps} from './components/transformFunctions.js'
+import {scrollOps} from './components/scrollProperty.js'
+import {svgDrawOps} from './components/svgDraw.js'
+import {svgMorphOps} from './components/svgMorph.js'
+import {svgTransformOps} from './components/svgTransform.js'
+
+// initialize your components
+const EssentialBoxModel = new Animation(essentialBoxModelOps)
+const ColorProperties = new Animation(colorsOps)
+const HTMLAttributes = new Animation(attrOps)
+const OpacityProperty = new Animation(opacityOps)
+const TextWrite = new Animation(textWriteOps)
+const TransformFunctions = new Animation(transformOps)
+const ScrollProperty = new Animation(scrollOps)
+const SVGDraw = new Animation(svgDrawOps)
+const SVGMorph = new Animation(svgMorphOps)
+const SVGTransform = new Animation(svgTransformOps)
+
+// export the GLOBAL !important
+export default {
+  Animation,
+  Components: {
+    EssentialBoxModel,
+    ColorProperties,
+    HTMLAttributes,
+    OpacityProperty,
+    TextWrite,
+    TransformFunctions,
+    ScrollProperty,
+    SVGDraw,
+    SVGMorph,
+    SVGTransform
+  },
+
+  Tween, // Tween Constructor
+  fromTo, // Tween Interface
+  to, // Tween Interface
+  TweenCollection, // Tween Collection
+  allFromTo, // Tween Collection Interface
+  allTo, // Tween Collection Interface
+
+  Objects,
+  Util,
+  Easing,
+  CubicBezier,
+  Render,
+  Interpolate,
+  Process,
+  Internals,
+  Selector,
+  Version
+}
+```
+
+Save your file then execute this command in your `kute.js/trunk` folder:
+```
+npm run custom INPUTFILE:src/index-custom.js,OUTPUTFILE:dist/my-custom-build.js,MIN:false,FORMAT:cjs
+```
+
+** Build Options**
+
+* INPUTFILE - allows you to specify the source file path
+* OUTPUTFILE - allows you to specify the output file path
+* MIN - when true, it will compress the output
+* FORMAT - umd|cjs|esm and any format you specify or configure your rollup for
 
 
 ## Legacy Browsers
