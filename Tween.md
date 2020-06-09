@@ -11,13 +11,13 @@ Note: this class doesn't support `to()` and `allTo()` methods.
 
 ## Tween Options:
 
-* `duration`: 500 set the animation duration in miliseconds. Default: 700.
-* `delay`: 500 set an animation delay in miliseconds. Default: 0.
-* `easing`: 'easingCubicInOut' set an easing function for the animation. Default: linear.
-* `onStart`: Function() set a callback function to be triggered when start() is used.
-* `onStop`: Function() set a callback function to be triggered when stop() is used.
-* `onUpdate`: Function() set a callback function to be triggered by update() on every tick.
-* `onComplete`: Function() set a callback function to be triggered when animation is complete.
+* `duration: 500` set the animation duration in milliseconds. Default: 700.
+* `delay: 500` set an animation delay in milliseconds. Default: 0.
+* `easing: 'easingCubicInOut'` set an easing function for the animation. Default: linear.
+* `onStart: Function()` set a callback function to be triggered when `start()` is called.
+* `onStop: Function()` set a callback function to be triggered when `stop()` is called
+* `onUpdate: Function()` set a callback function to be triggered by `update()` on every tick.
+* `onComplete: Function()` set a callback function to be triggered when animation is complete.
 
 ## Methods:
 
