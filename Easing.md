@@ -57,7 +57,7 @@ The In / Out explained:
 * `easingBackOut` would be best described as the previous function, but viewed in reverse mode.
 * `easingBackInOut` is a combination of the other two.
 
-**elasticity* easing functions describe the kind of animation where the object is elastic. With in and/or out as well.
+**elasticity** easing functions describe the kind of animation where the object is elastic. With in and/or out as well.
 
 * `easingElasticOut` would be best described by the movement of a guitar string after being pinched, moving up and down, with decreasing frequency, until it stops.
 * `easingElasticIn` would be best described as the above function but viewed in reverse mode.
@@ -72,3 +72,12 @@ The In / Out explained:
 # Cubic Bezier
 
 The [CubicBezier](https://github.com/thednp/CubicBezier) easing class creates easing functions with the same name as for the Robert Penner functions mentioned above, except it cannot create `bounce` or `elastic` easing functions. This is the default easing pack coming with KUTE.js starting KUTE.js v3.x.
+
+# Example
+```javascript
+let tween = KUTE.to('#target',{left: 150},{easing: 'easingCubicOut'})
+
+// or the slightly faster
+
+let tween = KUTE.to('#target',{left: 150},{easing: KUTE.Easing.easingCubicOut})
+```
