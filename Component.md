@@ -32,6 +32,31 @@ const componentNameOptions = {
 }
 ```
 
+**Multiple Property Component Structure**
+
+```javascript
+// multiple property component
+const componentNameOptions = {
+    component: 'componentName',
+    category: 'categoryName', // boxModel, borderRadius, colors, etc
+    properties: ['prop1','prop2'...], // some transform components use subProperties
+    defaultValues: {prop1: value1, prop2: value2....},
+    Util: {util1,util2...}
+    Interpolate: {numbers,colors,arrays,...},
+    functions: {
+        prepareStart: function(){},
+        prepareProperty: function(){},
+        onStart: {
+            prop1: function(){},
+            prop2: function(){},
+            // .................
+        }
+        onComplete: function(){},
+        crossCheck: function(){}
+    }
+}
+```
+
 **Initialize your component**
 
 ```javascript
