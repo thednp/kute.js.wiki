@@ -10,14 +10,14 @@ $ npm install --save kute.js
 var KUTE = require("kute.js");
 
 // start tweening
-var myTween = KUTE.to(translateX:150).start();
+var myTween = KUTE.to('#target', {translateX:150}).start();
 ```
 
 ## ES6/ES7
 ```javascript
 import KUTE from 'kute.js'
 
-let myTween = KUTE.to(translateX:150).start();
+var myTween = KUTE.to('#target', {translateX:150}).start();
 ```
 
 ## CDN
