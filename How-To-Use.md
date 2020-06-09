@@ -24,14 +24,14 @@ var myTween = KUTE.to('#target', {translateX:150}).start();
 In your website or your localhost, add the following code, the best would be to put it at the end of your body tag:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/kute.js@2.0.0/kute.min.js"></script> <!-- KUTE.js -->
+<script src="https://cdn.jsdelivr.net/npm/kute.js@2.0.0/kute.min.js"></script>
 <script>
   // Your awesome animation coding here.
 </script>
 ```
 An alternate CDN link here:
-```markup
-<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/2.0.0/kute.min.js"></script> <!-- KUTE.js -->
+```html
+<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/2.0.0/kute.min.js"></script>
 <script>
   // Your awesome animation coding here.
 </script>
@@ -40,8 +40,8 @@ An alternate CDN link here:
 ## Working Locally
 Download latest master from github, copy files from `dist` folder to your `app/assets/js/` folder, then add the following code, the best would be to put it at the end of your body tag:
 
-```markup
-<script src=".app/assets/js/kute.min.js"></script> <!-- KUTE.js -->
+```html
+<script src=".app/assets/js/kute.min.js"></script>
 <script>
   // Your awesome animation coding here.
 </script>
@@ -153,18 +153,19 @@ Don't use Modernizr, one of the things you can actually do is to use the Microso
 
 Some internal scripting require polyfill for a select set of legacy browsers, and KUTE.js comes with a solution based on [minifill](https://github.com/thednp/minifill).
 
-```markup
-<script src="https://cdn.jsdelivr.net/npm/kute.js@3.0.0/polyfill.min.js"></script> <!-- polyfill -->
-<script src="https://cdn.jsdelivr.net/npm/kute.js@3.0.0/kute.min.js"></script> <!-- KUTE.js -->
+```html
+<script src="https://cdn.jsdelivr.net/npm/kute.js@3.0.0/polyfill.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/kute.js@3.0.0/kute.min.js"></script>
 <script>
   // Your awesome animation coding here.
 </script>
 ```
 An alternate CDN link here:
-```markup
-<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/3.0.0/polyfill.min.js"></script> <!-- polyfill -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/3.0.0/kute.min.js"></script> <!-- KUTE.js -->
+```html
+<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/3.0.0/polyfill.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/3.0.0/kute.min.js"></script>
 <script>
   // Your awesome animation coding here.
 </script>
 ```
+Remember the polyfill must be added to your document before KUTE.js.
