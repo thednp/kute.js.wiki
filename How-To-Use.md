@@ -136,7 +136,7 @@ Save your file then execute this command in your `kute.js/trunk` folder:
 npm run custom INPUTFILE:src/index-custom.js,OUTPUTFILE:dist/my-custom-build.js,MIN:false,FORMAT:cjs
 ```
 
-** Build Options**
+**Build Options**
 
 * INPUTFILE - allows you to specify the source file path
 * OUTPUTFILE - allows you to specify the output file path
