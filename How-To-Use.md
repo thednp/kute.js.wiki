@@ -145,7 +145,7 @@ npm run custom INPUTFILE:src/index-custom.js,OUTPUTFILE:dist/my-custom-build.js,
 
 
 ## Legacy Browsers
-While KUTE.js v2.x doesn't actively support proprietary legacy browsers CSS properties, there are some workarounds you can play with: create a custom build to handle the properties you want to support on legacy browsers, set ways to detect the browsers and give them spacial tween objects.
+While KUTE.js v2.x doesn't actively support proprietary legacy browsers CSS properties, there are some workarounds you can play with: create a custom build to handle the properties you want to support on legacy browsers, set ways to detect the browsers and give them special tween objects.
 
 Some browsers don't actually support many properties, for instance IE8 doesn't support any transform property or RGBA colors while IE9 can only do 2D transformations. Check the [2D transforms](http://caniuse.com/#feat=transforms2d) and the [3D transforms](http://caniuse.com/#feat=transforms3d) browser support list for more information.
 
