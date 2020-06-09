@@ -23,7 +23,7 @@ var myTween = KUTE.to('#target', {translateX:150}).start();
 ## CDN
 In your website or your localhost, add the following code, the best would be to put it at the end of your body tag:
 
-```markup
+```html
 <script src="https://cdn.jsdelivr.net/npm/kute.js@2.0.0/kute.min.js"></script> <!-- KUTE.js -->
 <script>
   // Your awesome animation coding here.
