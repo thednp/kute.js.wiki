@@ -21,7 +21,7 @@ let myTween = KUTE.to(translateX:150).start();
 ```
 
 ## Working Locally
-Download latest master from github, copy files from `dist` folder to your `app/assets/js/` folder, thenadd the following code, the best would be to put it at the end of your body tag:
+Download latest master from github, copy files from `dist` folder to your `app/assets/js/` folder, then add the following code, the best would be to put it at the end of your body tag:
 
 ```markup
 <script src=".app/assets/js/kute.min.js"></script> <!-- KUTE.js -->
