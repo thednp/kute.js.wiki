@@ -4,7 +4,7 @@ KUTE.js has a collection of `Object` items that store utilities, easing function
 
 # Animation Base 
 
-The **Animation Base** class will only initialize component associated `Interpolate` function(s), the `onStart` and the `onComplete` functions, but will exclude any value processing or post processing functionality.
+The **Animation Base** class will only initialize component associated render functions and expects the input values to be pre-processed. They are the `Interpolate` function(s), the `onStart` and the `onComplete` functions, but will exclude any value processing or post processing functionality.
 
 The class is useful for creating very light distributions of KUTE.js capable of creating tween objects with preprocessed and ready to interpolate values. Because some **SVG** based components, color properties and others require lots of value processing for quite some space, you now have the option to store the processed values from tween objects that have completed their animation once and use them as preprocessed values in other tween objects.
 
