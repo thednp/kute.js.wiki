@@ -61,11 +61,10 @@ KUTE.js has a unique functionality that the **Tween Collection** class uses to m
 
 The class will return an object with the following structure:
 
-* `tweens` : Array holding the tween objects assigned to each element in the collection
-* `length` : Number the number of items in the collection
-* `prototype` : Object the methods associated to the object, see below
+* `tweens` : `[Array]` holding the tween objects assigned to each element in the collection
+* `length` : `<Number>` the number of items in the collection
+* `prototype` : `{Object}` the methods associated to the object, see [#Methods] below
 
-Note: this class doesn't support `to()` and `allTo()` methods.
 
 ## Tween Collection Options:
 
