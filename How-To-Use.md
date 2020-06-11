@@ -160,18 +160,18 @@ Don't use Modernizr, one of the things you can actually do is to use the Microso
 Some internal scripting require polyfill for a select set of legacy browsers, and KUTE.js comes with a solution based on [minifill](https://github.com/thednp/minifill).
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/kute.js@3.0.0/polyfill.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/kute.js@3.0.0/kute.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/kute.js@2.0.2/polyfill.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/kute.js@2.0.2/kute.min.js"></script>
 <script>
   // Your awesome animation coding here.
 </script>
 ```
 An alternate CDN link here:
 ```html
-<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/3.0.0/polyfill.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/3.0.0/kute.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/2.0.2/polyfill.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/kute.js/2.0.2/kute.min.js"></script>
 <script>
   // Your awesome animation coding here.
 </script>
 ```
-Remember the polyfill must be added to your document before KUTE.js.
+Remember: the polyfill must be added to your document before KUTE.js.
