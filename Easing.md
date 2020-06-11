@@ -71,7 +71,7 @@ The In / Out explained:
 
 # Cubic Bezier
 
-The [CubicBezier](https://github.com/thednp/CubicBezier) easing class creates easing functions with the same name as for the Robert Penner functions mentioned above, except it cannot create `bounce` or `elastic` easing functions. This is the default easing pack coming with KUTE.js starting KUTE.js v3.x.
+The [CubicBezier](https://github.com/thednp/CubicBezier) easing class creates easing functions with the same name as for the Robert Penner functions mentioned above, except it cannot create `bounce` or `elastic` easing functions. This is the default easing pack coming with KUTE.js starting KUTE.js v2.x.
 
 # Example
 ```javascript
