@@ -57,9 +57,9 @@ The goal of the development strategy is to be able to execute the script, update
 While garbage collection is a great way modern browsers use to clean the memory, sometimes the garbage collector can jump in anytime, causing drops in the order of milliseconds. Still, if it's the case, there are ways to help composing the layout faster, but we will see that in the performance testing page.
 
 ### Property Value Complexity
-Just like the high amount of simultaneous animations influence performance, the property value complexity is also an important factor. If we were to compare all the supported properties in terms of complexity, the list would go like this (from most expensive to least): path morphing, regular transform, matrix3d (not yet supported), box-shadow / text-shadow, colors, box model*, unitless props (scroll, opacity).
+Just like the high amount of simultaneous animations influence performance, the property value complexity is also an important factor. If we were to compare all the supported properties in terms of complexity, the list would go like this (from most expensive to least): `path` morphing, regular and `matrix3d` `transform`, `filter`, `box-shadow` / `text-shadow`, `colors`, box-model*, unitless props (scroll, opacity).
 
-Box-model properties of type resizers have additional performance drawbacks as discussed previously.
+*Box-model properties of type resizers have additional performance drawbacks as discussed previously.
 
 ### OSs, Desktops and Mobiles
 The performance tests have been performed mainly on Microsoft Windows 8.1 and Ubuntu Linux 14.04 Trusty Tahr with latest nVidia graphics drivers on both OSs, all set up for maximum performance. The browsers are obviously Firefox (both OSs), Google Chrome (both OSs), Opera (both OSs) and IE11 (Win8).
