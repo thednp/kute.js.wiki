@@ -6,10 +6,10 @@ The **Tween Base** class is the most basic constructor and covers the mininum re
 
 Since most animations may not require options like repeat or yoyo or various other methods, and their effects can be reproduced with the most basic tween constructor, TweenBase might be the right tool for your light application.
 
-Note: this class doesn't support `to()` and `allTo()` methods.
+Note: this class doesn't support `to()` and `allTo()` interface functions.
 
 
-## Tween Options:
+## Tween Base Options:
 
 * `duration: 500` set the animation duration in milliseconds. Default: 700.
 * `delay: 500` set an animation delay in milliseconds. Default: 0.
@@ -19,7 +19,7 @@ Note: this class doesn't support `to()` and `allTo()` methods.
 * `onUpdate: Function()` set a callback function to be triggered by `update()` on every tick.
 * `onComplete: Function()` set a callback function to be triggered when animation is complete.
 
-## Methods:
+## Tween Base Methods:
 
 * `start()` starts "ticking" and the animation for the tween object.
 * `stop()` stops the animation for the tween object.
@@ -32,8 +32,14 @@ The **Tween** extends the **TweenBase** class with a couple of additional method
 
 This class is bundled with the official `kute.js` distribution file.
 
-## Additional Tween Options:
-
+## Standard Tween Options:
+* `duration: 500` (inherited) set the animation duration in milliseconds. Default: 700.
+* `delay: 500` (inherited) set an animation delay in milliseconds. Default: 0.
+* `easing: 'easingCubicInOut'` (inherited) set an easing function for the animation. Default: linear.
+* `onStart: Function()` (inherited) set a callback function to be triggered when `start()` is called.
+* `onStop: Function()` (inherited) set a callback function to be triggered when `stop()` is called
+* `onUpdate: Function()` (inherited) set a callback function to be triggered by `update()` on every tick.
+* `onComplete: Function()` (inherited) set a callback function to be triggered when animation is complete.
 * `repeat: 5` set a number of repetitions for the animation. Default: 0.
 * `repeatDelay: 0` set a delay between repeated animations. Default: 0.
 * `yoyo` when TRUE and the above repeat option is set to more than 0, every odd animation iteration will run backwards. Default: FALSE.
@@ -41,8 +47,11 @@ This class is bundled with the official `kute.js` distribution file.
 * `onResume: Function()` set a callback function to be triggered when resume() is used.
 * `onRepeat: Function()` set a callback function to be triggered on each animation repetition.
 
-## Additional Methods:
-
+## Tween Standard Methods:
+* `start()` (inherited) starts "ticking" and the animation for the tween object.
+* `stop()` (inherited) stops the animation for the tween object.
+* `update()` (inherited) executes the properties' update functions on each tick.
+* `close()` (inherited) stops the "ticking".
 * `pause()` pauses the animation for the tween object.
 * `resume()` resumes the animation for the tween object.
 * `reverse()` will replace `valuesStart` object with `valuesEnd` object of the tween object when `yoyo` is TRUE.
@@ -63,7 +72,7 @@ The class will return an object with the following structure:
 
 * `tweens` : `[Array]` holding the tween objects assigned to each element in the collection
 * `length` : `<Number>` the number of items in the collection
-* `prototype` : `{Object}` the methods associated to the object, see [#Methods] below
+* `prototype` : `{Object}` the methods associated to the object, see [methods](#Tween-Collection-Methods) below
 
 
 ## Tween Collection Options:
@@ -74,7 +83,7 @@ The class will return an object with the following structure:
 * `easing: 'easingCubicInOut'` set an easing function for the animation. Default: `linear`.
 
 
-## Methods:
+## Tween Collection Methods:
 
 * `start(time)` calls the `start()` method for each tween object
 * `stop()` calls the `stop()` method for each tween object
