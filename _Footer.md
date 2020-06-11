@@ -1,0 +1,1 @@
+Found a typo or something? [Report it!](https://github.com/thednp/kute.js/issues)
