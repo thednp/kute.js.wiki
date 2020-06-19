@@ -78,16 +78,16 @@ import Animation from './animation/animation.js'
 
 // import components' objects
 // add/remove/replace any component 
-import {essentialBoxModelOps} from './components/boxModel.js'
-import {colorsOps} from './components/colorProperties.js'
-import {attrOps} from './components/htmlAttributes.js'
-import {opacityOps} from './components/opacityProperty.js'
-import {textWriteOps} from './components/textWrite.js'
-import {transformOps} from './components/transformFunctions.js'
-import {scrollOps} from './components/scrollProperty.js'
-import {svgDrawOps} from './components/svgDraw.js'
-import {svgMorphOps} from './components/svgMorph.js'
-import {svgTransformOps} from './components/svgTransform.js'
+import essentialBoxModelOps from './components/boxModelEssential.js'
+import colorsOps from './components/colorProperties.js'
+import attrOps from './components/htmlAttributes.js'
+import opacityOps from './components/opacityProperty.js'
+import textWriteOps from './components/textWrite.js'
+import transformOps from './components/transformFunctions.js'
+import scrollOps from './components/scrollProperty.js'
+import svgDrawOps from './components/svgDraw.js'
+import svgMorphOps from './components/svgMorph.js'
+import svgTransformOps from './components/svgTransform.js'
 
 // initialize your components
 const EssentialBoxModel = new Animation(essentialBoxModelOps)
