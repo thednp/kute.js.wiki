@@ -7,7 +7,7 @@ _Tween Object_ is a [JavaScript Object](https://developer.mozilla.org/en-US/docs
 **polyfill** is a term introduced by Remy Sharp back in 2009 as "a piece of code (or plugin) that provides the technology that you, the developer, expect the browser to provide natively". Basically a polyfill covers what legacy browsers don't support or in other cases corrects the implemented behavior that is different from the standards. [More details](https://remysharp.com/2010/10/08/what-is-a-polyfill).
 
 ## What is requestAnimationFrame?
-**requestAnimationFrame** is a Javascript method developed to enable hardware acceleration animations for the web today. In Javascript, the `window.requestAnimationFrame(callback)` method is all we need to setup animations really for all the above mentioned animation engines. Some developers built a [polyfill](http://www.paulirish.com/2011/requestanimationframe-for-smart-animating/) to cover the legacy browsers chaos.
+**requestAnimationFrame** is a Javascript method developed to enable hardware accelerated animations for the web today. In Javascript, the `window.requestAnimationFrame(callback)` method is all we need to setup animations really for all the above mentioned animation engines. Some developers built a [polyfill](http://www.paulirish.com/2011/requestanimationframe-for-smart-animating/) to cover the legacy browsers chaos.
 
 ## What is JANK?
 **JANK** is a term used when browsers miss frames due to long script execution and/or long layout recomposition. JANK is the phenomenon reffering to severe frame drops. Luckily there are people who [explain all about it](http://www.html5rocks.com/en/tutorials/speed/rendering/), so you don't have to stay in the dark.
