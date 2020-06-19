@@ -18,7 +18,7 @@ KUTE.to('#selector',{opacity:1}).start()
 
 As you might have guessed, this method is useful for creating simple animations such as for scroll, hide/reveal elements, or generally when you don't know the current value of the property you are trying to animate.
 
-**.fromTo()** method is the best way to build animations for BEST performance and absolute control. The tests prove this method to be the fastest method but unlike the .to() method, it does not stack transform properties on chained tweens. Along with the performance advantage, you can set measurement units for both starting and end values, to avoid glitches. We've talked about this in the features page. Here's a quick example:
+**.fromTo()** method is the best way to build animations for BEST performance and absolute control. The tests prove this method to be the fastest method but unlike the .to() method, it does not stack transform properties on chained tweens. Along with the performance advantage, you can set measurement units for both starting and end values, to avoid glitches. Here's a quick example:
 
 ```javascript
 KUTE.fromTo('#selector',{opacity:1},{opacity:0}).start()
